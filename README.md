@@ -181,3 +181,24 @@ without a skill under equivalent task conditions.
 Improving through evidence.**
 
 </div>
+
+
+## AI Engineering & Research Projects
+
+### RGDO - AI Execution & Verification Framework
+
+Reality, Goal, Decision and Outcome.
+A framework for evidence-based AI execution,
+decision integrity, targeted correction,
+and outcome verification.
+
+[View RGDO Framework](https://github.com/fazal-urrehman/rgdo-ai-execution-framework)
+
+### DDI - Digital Discovery Intelligence
+
+Research-driven information architecture covering
+12 discovery domains, including SEO, GEO, AEO,
+structured data and AI agent discoverability.
+
+[View DDI Architecture](https://github.com/fazal-urrehman/ddi-digital-discovery-intelligence)
+
