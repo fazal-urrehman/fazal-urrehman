@@ -39,6 +39,38 @@ execution and evidence-based verification.
 | Laravel | MVC architecture, routing, middleware, Eloquent ORM and business logic |
 | MySQL | Relational database design, queries, relationships and data integrity |
 
+<!-- PORTFOLIO-START -->
+
+## Featured Backend Projects
+
+### [PHP & MySQL Stock Reservation](https://github.com/fazal-urrehman/php-mysql-stock-reservation)
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Tests](https://github.com/fazal-urrehman/php-mysql-stock-reservation/actions/workflows/tests.yml/badge.svg)
+
+Transactional stock reservation with row-level locking, idempotent requests, validation and rollback.
+
+### [Laravel Ticket REST API](https://github.com/fazal-urrehman/laravel-ticket-api)
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Tests](https://github.com/fazal-urrehman/laravel-ticket-api/actions/workflows/tests.yml/badge.svg)
+
+REST API with Sanctum authentication, resource-level authorization, validation, filtering and pagination.
+
+### [Laravel Order Management](https://github.com/fazal-urrehman/laravel-order-management)
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Tests](https://github.com/fazal-urrehman/laravel-order-management/actions/workflows/tests.yml/badge.svg)
+
+Order lifecycle management with transactional business logic, stock control, price snapshots and event history.
+
+These AI-assisted portfolio projects demonstrate backend engineering concepts and include automated tests and technical documentation.
+
+<!-- PORTFOLIO-END -->
+
 ## AI Skill Engineering
 
 I develop reusable AI skills that translate
